@@ -1,3 +1,21 @@
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
+  <img alt="Alok1300: GitHub profile. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+</picture>
+</p>
+
+<p align="center"><b>Alok1300</b></p>
+
+
+#### Signal
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
+  <img alt="The last 365 days as a seismograph: 29 contributions on 8 active days. Longest streak 2 days, 0 stars, 1 followers, 1 years on GitHub. Languages: TypeScript 59%, CSS 12%, Python 11%, HTML 11%, C++ 7%." src="./assets/adhd-signal-light.svg" width="100%">
+</picture>
+</p>
 
 I'm a B.Tech student at **Chandigarh University**, building a strong foundation in software development. I enjoy learning how things work, solving programming problems, and making useful things with code.
 
@@ -34,6 +52,23 @@ I'm a B.Tech student at **Chandigarh University**, building a strong foundation 
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alok1300&layout=compact&theme=tokyonight&title_color=f901cb&icon_color=f901cb&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages in Alok1300's public repositories" />
 </p>
 
+</details>
+
 #### Open tabs
 
 - `TAB 01` **[Tree009](https://github.com/Alok1300/Tree009)**  
+  <sub>C++</sub>
+- `TAB 02` **[campus-ai-bot](https://github.com/Alok1300/campus-ai-bot)**  
+  <sub>Python</sub>
+- `TAB 03` **[medical](https://github.com/Alok1300/medical)**  
+  <sub>HTML</sub>
+- `TAB 04` **[sparkclean-web](https://github.com/Alok1300/sparkclean-web)**  
+  <sub>TypeScript</sub>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+</picture>
+</p>
+
