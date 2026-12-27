@@ -39,21 +39,6 @@ I'm a B.Tech student at **Chandigarh University**, building a strong foundation 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-#### Signal
-
-<p align="center">
-
-</details>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Alok1300&show_icons=true&theme=tokyonight&title_color=f901cb&icon_color=f901cb&hide_border=true&bg_color=00000000" alt="Public GitHub stats for Alok1300" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alok1300&layout=compact&theme=tokyonight&title_color=f901cb&icon_color=f901cb&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages in Alok1300's public repositories" />
-</p>
-
-</details>
-
 #### Open tabs
 
 - `TAB 01` **[Tree009](https://github.com/Alok1300/Tree009)**  
