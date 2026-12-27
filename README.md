@@ -57,3 +57,26 @@ I'm a B.Tech student at **Chandigarh University**, building a strong foundation 
 </picture>
 </p>
 
+
+
+### 📈 Contribution Activity
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alok1300&theme=tokyo-night&hide_border=true&bg_color=00000000&color=56d4dd&line=f901cb&point=ffffff" alt="GitHub contribution activity for Alok1300" />
+</p>
+
+### 🐍 Contributions in Motion
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alok1300/Alok1300/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alok1300/Alok1300/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/Alok1300/Alok1300/output/github-snake.svg" width="100%" alt="Animated snake moving across Alok1300's GitHub contribution graph" />
+  </picture>
+</p>
+
+### 💭 A Random Dev Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="A randomly selected developer quote" />
+</p>
