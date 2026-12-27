@@ -1,0 +1,25 @@
+{
+  "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
+  "version": 1,
+  "template": "singularity",
+  "readmeSha": "13ce157782cb3f2187a2b3d418fd011e6c98a788",
+  "fields": {
+    "name": "Alok1300",
+    "headline": "",
+    "location": "",
+    "intro": "",
+    "now": "",
+    "website": "",
+    "email": "",
+    "links": [],
+    "sponsorBadge": true,
+    "featured": [
+      "Tree009",
+      "campus-ai-bot",
+      "medical",
+      "sparkclean-web"
+    ],
+    "sponsorWall": false,
+    "templateData": {}
+  }
+}
