@@ -1,3 +1,11 @@
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
+  <img alt="Alok1300: GitHub profile. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+</picture>
+</p>
+
+<p align="center"><b>Alok1300</b></p>
 
 
 #### Signal
