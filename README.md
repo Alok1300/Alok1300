@@ -36,25 +36,6 @@ I'm a B.Tech student at **Chandigarh University**, building a strong foundation 
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-#### Open tabs
-
-- `TAB 01` **[Tree009](https://github.com/Alok1300/Tree009)**  
-  <sub>C++</sub>
-- `TAB 02` **[campus-ai-bot](https://github.com/Alok1300/campus-ai-bot)**  
-  <sub>Python</sub>
-- `TAB 03` **[medical](https://github.com/Alok1300/medical)**  
-  <sub>HTML</sub>
-- `TAB 04` **[sparkclean-web](https://github.com/Alok1300/sparkclean-web)**  
-  <sub>TypeScript</sub>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
-</picture>
-</p>
-
-
 
 ### 📈 Contribution Activity
 
@@ -76,4 +57,22 @@ I'm a B.Tech student at **Chandigarh University**, building a strong foundation 
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="A randomly selected developer quote" />
+</p>
+
+#### Open tabs
+
+- `TAB 01` **[Tree009](https://github.com/Alok1300/Tree009)**  
+  <sub>C++</sub>
+- `TAB 02` **[campus-ai-bot](https://github.com/Alok1300/campus-ai-bot)**  
+  <sub>Python</sub>
+- `TAB 03` **[medical](https://github.com/Alok1300/medical)**  
+  <sub>HTML</sub>
+- `TAB 04` **[sparkclean-web](https://github.com/Alok1300/sparkclean-web)**  
+  <sub>TypeScript</sub>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+</picture>
 </p>
