@@ -5,9 +5,6 @@
 </picture>
 </p>
 
-<p align="center"><b>Alok1300</b></p>
-
-
 #### Signal
 
 <p align="center">
